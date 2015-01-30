@@ -2,7 +2,7 @@ The `WatchFace` class has some methods that assist in making your watch face com
 
 ```java
 // format 12 hour time (e.g. 3:45)
-private SimpleDateFormat mTimeFormat12 = new SimpleDateFormat("KK:mm");
+private SimpleDateFormat mTimeFormat12 = new SimpleDateFormat("h:mm");
 // format 24 hour time (e.g. 15:45)
 private SimpleDateFormat mTimeFormat24 = new SimpleDateFormat("HH:mm");
 
