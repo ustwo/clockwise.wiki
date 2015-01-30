@@ -16,7 +16,7 @@ git clone https://github.com/ustwo/Clockwise.git
 
 #### Wearable Library  
 
-Download Latest JAR => [clockwise-wearable.jar][2]  
+Download Latest AAR => [clockwise-wearable.aar][2]  
 
 Gradle =>  
 ```groovy
@@ -37,5 +37,5 @@ Binary History => [Maven Central Repository][3]
 _Coming Soon…_  
 
 [1]:https://developer.android.com/training/wearables/watch-faces/service.html#CreateProject
-[2]:https://search.maven.org/remote_content?g=com.ustwo.android&a=clockwise&v=LATEST
+[2]:https://repo1.maven.org/maven2/com/ustwo/android/clockwise-wearable/1.0.0/clockwise-wearable-1.0.0.aar
 [3]:http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.ustwo.android%22%20AND%20a%3A%22clockwise-wearable%22
