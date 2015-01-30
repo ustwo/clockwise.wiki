@@ -16,9 +16,6 @@ git clone https://github.com/ustwo/Clockwise.git
 
 #### Wearable Library  
 
-_Coming Soon To Maven Central…_  
-
-<!--
 Download Latest JAR => [clockwise-wearable.jar][2]  
 
 Gradle =>  
@@ -34,7 +31,6 @@ Maven =>
 </dependency>
 ```
 Binary History => [Maven Central Repository][3]
--->
 
 #### Mobile Library  
 
