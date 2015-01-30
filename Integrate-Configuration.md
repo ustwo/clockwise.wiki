@@ -1,0 +1,5 @@
+Android Wear includes the ability to [provide configuration activities][1] for your watch face, both on the wearable and in the companion mobile application. This is another area that, as mentioned on the [Home][2] page, we plan to extend the capabilities of Clockwise even more in an upcoming version. The goal is to allow developers to focus solely on developing the configuration activities and allowing Clockwise to manage passing the preference data between devices, notifying of changes to preferences, and keeping the values in sync between the devices. In the meantime, you can follow the [guidelines][1] described in the Android documentation and utilize the `WearableApiHelper` and `ConnectedWatchFace` to help pass preference data back and forth between the wearable and companion app, as described in the [Integrate Data][3] section.
+
+[1]:http://developer.android.com/training/wearables/watch-faces/configuration.html
+[2]:https://github.com/ustwo/Clockwise/wiki#whats-coming
+[3]:https://github.com/ustwo/Clockwise/wiki/Integrate-Data
