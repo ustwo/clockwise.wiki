@@ -11,9 +11,9 @@ ustwo worked with Google to develop the [first watch faces on the Android Wear p
 
 Here are links to the ustwo's existing watch faces in the Play Store, all built on top of Clockwise:
 
-<img src="https://github.com/ustwo/watch-face-framework/wiki/images/watch_faces_icon.png" align="left" height="30" width="30" />&nbsp;&nbsp;&nbsp;&nbsp;[ustwo Watch Faces][6]  
+<img src="https://github.com/ustwo/clockwise/wiki/images/watch_faces_icon.png" align="left" height="30" width="30" />&nbsp;&nbsp;&nbsp;&nbsp;[ustwo Watch Faces][6]  
 
-<img src="https://github.com/ustwo/watch-face-framework/wiki/images/smart_watch_faces_icon.png" align="left" height="30" width="30" />&nbsp;&nbsp;&nbsp;&nbsp;[ustwo Smart Watch Faces][7]  
+<img src="https://github.com/ustwo/clockwise/wiki/images/smart_watch_faces_icon.png" align="left" height="30" width="30" />&nbsp;&nbsp;&nbsp;&nbsp;[ustwo Smart Watch Faces][7]  
 
 ### What's Coming  
 
@@ -27,11 +27,6 @@ We are working diligently to bring the following functionality to Clockwise:
 ### Community  
 
 ustwo plans to start accepting pull requests for this repo in the near future. In the meantime, please continue to utilize [GitHub Issues][4] and email us at [clockwise@ustwo.com][5] with any and all feedback. We would love to hear your thoughts on how we can improve Clockwise!  
-
-<!-- 
-use this in github io page?
-<iframe src="https://ghbtns.com/github-btn.html?user=mitchctodd&repo=watch-face-framework&type=watch&count=true&size=large&v=2" frameborder="0" scrolling="0" width="160px" height="30px"></iframe>
--->
 
 ### About The Team
   
