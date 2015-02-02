@@ -37,5 +37,5 @@ Binary History => [Maven Central Repository][3]
 _Coming Soon…_  
 
 [1]:https://developer.android.com/training/wearables/watch-faces/service.html#CreateProject
-[2]:https://repo1.maven.org/maven2/com/ustwo/android/clockwise-wearable/1.0.0/clockwise-wearable-1.0.0.aar
+[2]:https://repository.sonatype.org/service/local/artifact/maven/redirect?r=central-proxy&g=com.ustwo.android&a=clockwise-wearable&p=aar&v=LATEST
 [3]:http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.ustwo.android%22%20AND%20a%3A%22clockwise-wearable%22
