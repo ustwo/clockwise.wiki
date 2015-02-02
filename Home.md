@@ -32,13 +32,13 @@ ustwo plans to start accepting pull requests for this repo in the near future. I
   
 The ustwo Android Wear team is large and spans many backgrounds and perspectives. We all worked together over the course of many months to architect, contribute and iterate on Clockwise. Here are our profiles:
 
-* [EMMA GUY][EMMA]
-* [GERMAN BEJARANO][GERMAN]
-* [MARK SHIPTON][MARK]
-* [MAURO CAPPONI][MAURO]
-* [MITCH TODD][MITCH]
-* [TOFFER JAKOBSEN][TOFFER]
-* [VASILIY DEYCH][VASILIY]
+* [Emma Guy][EMMA]
+* [German Bejarano][GERMAN]
+* [Mark Shipton][MARK]
+* [Mauro Capponi][MAURO]
+* [Mitch Todd][MITCH]
+* [Toffer Jakobsen][TOFFER]
+* [Vasiliy Deych][VASILIY]
 
 Please feel free to contact our dev team at any time with questions/comments/feedback either through GitHub or by using our contact email => [clockwise@ustwo.com][5]  
 
