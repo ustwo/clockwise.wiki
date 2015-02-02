@@ -26,7 +26,7 @@ We are working diligently to bring the following functionality to Clockwise:
 
 ### Community  
 
-ustwo plans to start accepting pull requests for this repo in the near future. In the meantime, please continue to utilize [GitHub Issues][4] and email us at [clockwise@ustwo.com][5] with any and all feedback. We would love to hear your thoughts on how we can improve Clockwise!  
+If you would like to contribute to Clockwise, please feel free to fork the repository and submit pull requests. When submitting code, please be sure to follow the [Android Code Style Guidelines][10]. Also, please continue to utilize [GitHub Issues][4] and email us at [clockwise@ustwo.com][5] with any and all feedback. We would love to hear your thoughts on how we can improve Clockwise!  
 
 ### About The Team
   
@@ -74,6 +74,7 @@ Please feel free to contact our dev team at any time with questions/comments/fee
 [7]:https://play.google.com/store/apps/details?id=com.ustwo.watchfaces.smart
 [8]:http://wear.ustwo.com
 [9]:https://developer.android.com/design/wear/watchfaces.html
+[10]:https://source.android.com/source/code-style.html
 [TOFFER]:https://www.linkedin.com/profile/view?id=102142020
 [EMMA]:https://www.linkedin.com/profile/view?id=74481502
 [GERMAN]:https://www.linkedin.com/profile/view?id=4487138
