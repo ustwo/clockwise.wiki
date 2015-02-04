@@ -35,6 +35,7 @@ The ustwo Android Wear team is large and spans many backgrounds and perspectives
 * [Emma Guy][EMMA]
 * [German Bejarano][GERMAN]
 * [Mark Shipton][MARK]
+* [Martin Stolz][MARTIN]
 * [Mauro Capponi][MAURO]
 * [Mitch Todd][MITCH]
 * [Toffer Jakobsen][TOFFER]
@@ -82,3 +83,4 @@ Please feel free to contact our dev team at any time with questions/comments/fee
 [MAURO]:https://www.linkedin.com/profile/view?id=11823286
 [MITCH]:https://www.linkedin.com/profile/view?id=15243270
 [VASILIY]:https://www.linkedin.com/profile/view?id=45988048
+[MARTIN]:https://www.linkedin.com/profile/view?id=228493641
