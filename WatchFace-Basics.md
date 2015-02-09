@@ -77,7 +77,7 @@ It's important to note that calls to `getTime()` do not force an underlying `set
 
 ##### `onTimeChanged()`
 
-This is called prior to each `onDraw()` call and passes the `WatchFaceTime` instance for the last time `onTimeChanged()` was called along with an updated `WatchFaceTime` instance. This callback is provided to have a place to perform view/logic updates at specific times (e.g. only when the hour value changes). More info on utilizing the `onTimeChanged()` callback can be found in the [Consider CPU][8] section.
+This is called prior to each `onDraw()` call and passes the `WatchFaceTime` instance for the last time `onTimeChanged()` was called along with an updated `WatchFaceTime` instance. This callback is provided to have a place to perform view/logic updates at specific times (e.g. only when the hour value changes). More info on utilizing the `onTimeChanged()` callback can be found in the [Optimize Performance][8] section.
 
 ##### Time-related Intents
 
@@ -88,13 +88,12 @@ Any time the user changes the date, time, or time zone on their phone, that info
 To build a watch face that can communicate with a connected device, you should extend the `ConnectedWatchFace` class, which is an extension of `WatchFace`. `ConnectedWatchFace` manages an instance of [`GoogleApiClient`][9], exposing methods to send data to connected nodes and callbacks to receive data from connected nodes. More info on utilizing the `ConnectedWatchFace` can be found in the [Integrate Data][10] and [Integrate Configuration][11] sections.
 
 [1]:http://developer.android.com/training/wearables/watch-faces/index.html
-[2]:https://github.com/ustwo/Clockwise/wiki/How-To's#handle-watch-face-modes
 [3]:https://developer.android.com/training/wearables/watch-faces/service.html#RegisterService
 [4]:https://github.com/ustwo/Clockwise/wiki/WatchFace-Basics#managing-time
-[5]:https://github.com/ustwo/Clockwise/wiki/How-To's#handle-watch-face-modes
+[5]:https://github.com/ustwo/clockwise/wiki/Handle-Watch-Face-Modes
 [6]:http://developer.android.com/reference/android/app/Service.html
-[7]:https://github.com/ustwo/Clockwise/wiki/How-To's#handle-seconds-tick-vs-continuous
-[8]:https://github.com/ustwo/Clockwise/wiki/How-To's#consider-cpu
+[7]:https://github.com/ustwo/clockwise/wiki/Handle-Seconds:-Tick-vs.-Continuous
+[8]:https://github.com/ustwo/clockwise/wiki/Optimize-Performance
 [9]:https://developer.android.com/google/auth/api-client.html
-[10]:https://github.com/ustwo/Clockwise/wiki/How-To's#integrate-data
-[11]:https://github.com/ustwo/Clockwise/wiki/How-To's#integrate-configuration
+[10]:https://github.com/ustwo/clockwise/wiki/Integrate-Data
+[11]:https://github.com/ustwo/clockwise/wiki/Integrate-Configuration
