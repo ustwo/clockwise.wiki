@@ -15,7 +15,7 @@
 * [React To Card Peek Events][58]  
 
 ###### Samples
-* [Sample Watch Face][6]  
+* [Museum][6]  
 
 [1]:https://github.com/ustwo/clockwise/wiki
 [2]:https://github.com/ustwo/clockwise/wiki/Getting-Started
@@ -31,4 +31,4 @@
 [56]:https://github.com/ustwo/clockwise/wiki/Draw-Analog-Clock-Hands
 [57]:https://github.com/ustwo/clockwise/wiki/Support-12-and-24-Hour-Formats
 [58]:https://github.com/ustwo/clockwise/wiki/React-To-Card-Peek-Events
-[6]:https://github.com/ustwo/clockwise/wiki/Sample-Watch-Face
+[6]:https://github.com/ustwo/clockwise/wiki/Museum
